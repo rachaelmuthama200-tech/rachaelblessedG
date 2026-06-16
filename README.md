@@ -1,4 +1,4 @@
-Hi, I'm [Rachael Ndunge]
+## Hi, I'm [Rachael Ndunge]
 
 ## About Me
 - I'm currently learning programming,an IYF We Can Academy pragram
