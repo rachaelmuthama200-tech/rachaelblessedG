@@ -9,7 +9,7 @@ Hi, I'm [Rachael Ndunge]
 - [Python]
 
 ## Current Projects
-- [Project name](link) — short description
+- [Project name](iyfwecanacademy_sn 11_rachaelblessedG) — short description
 
 ## How to Reach Me
 - Email: [rachaelmuthama200@gmail.com]
